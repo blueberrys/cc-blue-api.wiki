@@ -2,6 +2,7 @@
 
 Simplifies file reading, writing, etc.
 
+***
 
 #### write(path, data)
 Writes data to file at path.
