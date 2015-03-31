@@ -2,6 +2,7 @@
 
 This is the core of BlueAPI.
 
+***
 
 #### setRoot(root)
 Sets the root directory for loading modular api's.
