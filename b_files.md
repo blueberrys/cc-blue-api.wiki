@@ -20,8 +20,8 @@ Appends data to file, creates new if needed.
 Removes specific data from file.
 
 #### trimLuaExtFile(file)
-Removes .lua extension of a file.
-Useful for loading api's.
+Removes .lua extension of a file.  
+Useful for loading api's.  
 
 #### trimLuaExtDir(dir, recursive)
 Removes .lua extension of all lua files in dir.
