@@ -5,9 +5,11 @@ Easily install projects from GitHub
 ***
 
 #### install(username, repo, branch, path, exclude)
+Params:  
 Username 	- GitHub username  
-repo 		- GitHub repo name  
-branch		- Github branch (default "master")  
-path		- Local install path (default "/")  
-exclude		- Table containing the relative path of folders/files to exclude  
+Repo 		- GitHub repo name  
+Branch		- Github branch (default "master")  
+Path		- Local install path (default "/")  
+Exclude		- Table containing the relative path of folders/files to exclude  
+  
 eg: install("blueberrys", "cc-blue-api", "master", "blue-api", {"README.md"})
